@@ -1,0 +1,5 @@
+#!/bin/sh
+# Development placeholder for the signed native Streaming Engine artifact.
+# The production package ships the real worker here; the OS service supervisor
+# is not started from the example Store.
+exit 0

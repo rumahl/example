@@ -1,0 +1,6 @@
+#!/bin/sh
+# Development placeholder for the signed rumahl Linux Runtime artifact.
+# The production runtime is the host-side rootfs and stream supervisor; this
+# example package exists so the Store can resolve the browser dependency in a
+# local catalog end to end.
+exit 0

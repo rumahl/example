@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "publisherId": "com.rumahl.examples",
+  "app": {
+    "appId": "com.microsoft.edge",
+    "version": "1.1.0",
+    "displayName": "Microsoft Edge",
+    "runtime": {
+      "kind": "upstream",
+      "entrypoints": []
+    },
+    "lifecycle": "on-demand",
+    "streamPresentation": {
+      "appEntrypoint": "main",
+      "preferredSize": {
+        "width": 1280,
+        "height": 720
+      },
+      "preferredFrameRate": 30
+    },
+    "distribution": {
+      "type": "upstream",
+      "redistribution": false,
+      "source": "https://packages.microsoft.com/repos/edge/",
+      "package": "microsoft-edge-stable",
+      "key": "https://packages.microsoft.com/keys/microsoft.asc",
+      "keyFingerprint": "BC528686B50D79E339D3721CEB3E94ADBE1229CF",
+      "executable": "opt/microsoft/msedge/microsoft-edge",
+      "terms": "https://www.microsoft.com/servicesagreement"
+    },
+    "permissions": [
+      {
+        "id": "com.rumahl.os.network",
+        "scope": "user-own",
+        "required": true,
+        "reason": "Browse websites and connect to services on the internet"
+      },
+      {
+        "id": "com.rumahl.os.network.private",
+        "scope": "user-own",
+        "required": true,
+        "reason": "Reach devices on private IP addresses such as your router, NAS or home servers"
+      },
+      {
+        "id": "com.rumahl.os.network.internal",
+        "scope": "user-own",
+        "required": true,
+        "reason": "Connect to services running internally on this device"
+      },
+      {
+        "id": "com.rumahl.os.files",
+        "scope": "user-own",
+        "required": true,
+        "reason": "Open and save files from local folders"
+      },
+      {
+        "id": "com.rumahl.os.clipboard",
+        "scope": "user-own",
+        "required": false,
+        "reason": "Copy and paste between this app and other apps"
+      },
+      {
+        "id": "com.rumahl.os.notification",
+        "scope": "user-own",
+        "required": false,
+        "reason": "Show download and site notifications"
+      },
+      {
+        "id": "com.rumahl.os.background",
+        "scope": "user-own",
+        "required": false,
+        "reason": "Continue background sync and notifications after the window is closed"
+      }
+    ]
+  },
+  "files": []
+}

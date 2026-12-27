@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "publisherId": "com.rumahl",
+  "app": {
+    "appId": "com.rumahl.streaming",
+    "version": "1.0.0",
+    "displayName": "rumahl Display Engine",
+    "runtime": {
+      "kind": "native",
+      "entrypoints": [
+        {
+          "id": "engine",
+          "kind": "native-artifact",
+          "path": "runtime/engine"
+        }
+      ]
+    },
+    "lifecycle": "always-on",
+    "system": "service",
+    "providedCapabilities": [
+      "com.rumahl.streaming.v1"
+    ]
+  }
+}

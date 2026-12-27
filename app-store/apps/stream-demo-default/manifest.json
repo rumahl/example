@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "publisherId": "com.rumahl",
+  "app": {
+    "appId": "com.rumahl.streamdemo-default",
+    "version": "1.0.0",
+    "displayName": "Stream Demo Default",
+    "runtime": {
+      "kind": "native",
+      "entrypoints": [
+        {
+          "id": "default",
+          "kind": "native-artifact",
+          "path": "runtime/demo"
+        }
+      ]
+    },
+    "system": "app",
+    "streamPresentation": {
+      "appEntrypoint": "default",
+      "preferredSize": {
+        "width": 1280,
+        "height": 800
+      },
+      "preferredFrameRate": 30,
+      "minEngineVersion": "1.0.0"
+    }
+  }
+}

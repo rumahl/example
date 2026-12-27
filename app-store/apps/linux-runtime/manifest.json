@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "publisherId": "com.rumahl",
+  "app": {
+    "appId": "com.rumahl.linux-runtime",
+    "version": "1.0.0",
+    "displayName": "rumahl Linux Runtime (RLR)",
+    "runtime": {
+      "kind": "native",
+      "entrypoints": [
+        {
+          "id": "runtime",
+          "kind": "native-artifact",
+          "path": "runtime/runtime"
+        }
+      ]
+    },
+    "lifecycle": "on-demand",
+    "system": "app",
+    "providedCapabilities": [
+      "com.rumahl.linux-runtime.v1"
+    ]
+  },
+  "files": []
+}

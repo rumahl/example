@@ -1,0 +1,5 @@
+#!/bin/sh
+# Development placeholder for the streamed app's native artifact.
+# The local stream supervisor runs RUMAHL_STREAM_SESSION_COMMAND inside the
+# engine's own Wayland compositor.
+exit 0
